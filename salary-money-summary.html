@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Where Did The Salary Go? (29 May – 10 June)</title>
+<style>
+  :root{
+    --paper:#FFFDF5;
+    --ink:#2B2620;
+    --rule:#E8DFC8;
+    --green:#1E7A46;
+    --red:#B3372B;
+    --amber:#9A6B1F;
+    --soft:#F4EEDC;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:Georgia,'Times New Roman',serif;
+    line-height:1.5;
+    max-width:680px;
+    margin:0 auto;
+    padding:28px 20px 60px;
+  }
+  .eyebrow{
+    font-family:Arial,Helvetica,sans-serif;
+    font-size:13px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--amber);
+    margin-bottom:6px;
+  }
+  h1{
+    font-size:34px;
+    line-height:1.15;
+    margin-bottom:6px;
+    font-weight:700;
+  }
+  .sub{
+    font-size:17px;
+    color:#6B6354;
+    margin-bottom:30px;
+  }
+
+  /* The big three numbers */
+  .bigthree{
+    border-top:3px solid var(--ink);
+    border-bottom:3px solid var(--ink);
+    padding:22px 0;
+    margin-bottom:36px;
+  }
+  .bigrow{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    padding:10px 0;
+  }
+  .bigrow + .bigrow{border-top:1px dashed var(--rule);}
+  .biglabel{font-size:19px;}
+  .biglabel small{display:block;font-size:14px;color:#857B66;font-family:Arial,sans-serif;}
+  .bigamt{
+    font-size:30px;
+    font-weight:700;
+    font-variant-numeric:tabular-nums;
+    white-space:nowrap;
+  }
+  .in{color:var(--green);}
+  .out{color:var(--red);}
+  .left{color:var(--ink);}
+
+  h2{
+    font-size:23px;
+    margin:38px 0 6px;
+  }
+  .note{
+    font-size:15px;
+    color:#857B66;
+    font-family:Arial,sans-serif;
+    margin-bottom:16px;
+  }
+
+  /* Spend list with bars */
+  .spend{
+    list-style:none;
+  }
+  .spend li{
+    padding:13px 0 14px;
+    border-bottom:1px solid var(--rule);
+  }
+  .spendrow{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:12px;
+  }
+  .who{font-size:18px;}
+  .who small{display:block;font-size:13.5px;color:#857B66;font-family:Arial,sans-serif;}
+  .amt{
+    font-size:20px;
+    font-weight:700;
+    color:var(--red);
+    font-variant-numeric:tabular-nums;
+    white-space:nowrap;
+  }
+  .bar{
+    height:9px;
+    background:var(--soft);
+    border-radius:5px;
+    margin-top:9px;
+    overflow:hidden;
+  }
+  .bar i{
+    display:block;
+    height:100%;
+    background:var(--red);
+    border-radius:5px;
+  }
+  .smallspend .bar i{background:var(--amber);}
+  .smallspend .amt{color:var(--amber);}
+
+  /* Balance ladder */
+  .ladder{list-style:none;border-left:3px solid var(--rule);margin-left:8px;}
+  .ladder li{
+    position:relative;
+    padding:0 0 18px 22px;
+  }
+  .ladder li::before{
+    content:"";
+    position:absolute;
+    left:-8px;top:7px;
+    width:13px;height:13px;
+    border-radius:50%;
+    background:var(--paper);
+    border:3px solid var(--red);
+  }
+  .ladder li.up::before{border-color:var(--green);}
+  .ldate{
+    font-family:Arial,sans-serif;
+    font-size:13px;
+    letter-spacing:1px;
+    color:#857B66;
+    text-transform:uppercase;
+  }
+  .lmain{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:10px;
+  }
+  .lwhat{font-size:17px;}
+  .lbal{
+    font-size:19px;
+    font-weight:700;
+    font-variant-numeric:tabular-nums;
+    white-space:nowrap;
+  }
+  .up .lbal{color:var(--green);}
+
+  /* Takeaway box */
+  .takeaway{
+    margin-top:40px;
+    background:var(--soft);
+    border:2px solid var(--ink);
+    border-radius:10px;
+    padding:20px 22px;
+  }
+  .takeaway h2{margin:0 0 10px;font-size:21px;}
+  .takeaway p{font-size:17.5px;margin-bottom:10px;}
+  .takeaway p:last-child{margin-bottom:0;}
+  .takeaway b{color:var(--red);}
+  .takeaway .good{color:var(--green);font-weight:700;}
+</style>
+</head>
+<body>
+
+<p class="eyebrow">Vidya's SBI account · 29 May to 10 June 2026</p>
+<h1>Where did the salary go?</h1>
+<p class="sub">A simple picture of the money — easy to read, no bank language.</p>
+
+<div class="bigthree">
+  <div class="bigrow">
+    <span class="biglabel">Salary came on 29 May<small>Balance became ₹1,03,073</small></span>
+    <span class="bigamt in">+ ₹58,727</span>
+  </div>
+  <div class="bigrow">
+    <span class="biglabel">Money that went out<small>In just 12 days</small></span>
+    <span class="bigamt out">− ₹97,060</span>
+  </div>
+  <div class="bigrow">
+    <span class="biglabel">Left in account on 10 June</span>
+    <span class="bigamt left">₹16,483</span>
+  </div>
+</div>
+
+<h2>The 9 big payments took most of it</h2>
+<p class="note">These alone are about ₹82,000 — this is the real reason the balance fell.</p>
+<ul class="spend">
+  <li>
+    <div class="spendrow"><span class="who">Mrs Kott (selvigopal)<small>7 June — one single transfer</small></span><span class="amt">₹20,000</span></div>
+    <div class="bar"><i style="width:100%"></i></div>
+  </li>
+  <li>
+    <div class="spendrow"><span class="who">Auto-debit (loan/EMI)<small>3 June — same amount cut every month</small></span><span class="amt">₹13,837</span></div>
+    <div class="bar"><i style="width:69%"></i></div>
+  </li>
+  <li>
+    <div class="spendrow"><span class="who">Yogeshwa<small>5 transfers (31 May, 2, 6, 7, 10 June)</small></span><span class="amt">₹12,100</span></div>
+    <div class="bar"><i style="width:61%"></i></div>
+  </li>
+  <li>
+    <div class="spendrow"><span class="who">Vinoth R<small>30 May</small></span><span class="amt">₹10,000</span></div>
+    <div class="bar"><i style="width:50%"></i></div>
+  </li>
+  <li>
+    <div class="spendrow"><span class="who">Prabhu G<small>4 June</small></span><span class="amt">₹10,000</span></div>
+    <div class="bar"><i style="width:50%"></i></div>
+  </li>
+  <li>
+    <div class="spendrow"><span class="who">Vidhya V (mahaluxury shop)<small>2 June</small></span><span class="amt">₹5,000</span></div>
+    <div class="bar"><i style="width:25%"></i></div>
+  </li>
+  <li>
+    <div class="spendrow"><span class="who">Mohamed (mdthoufeek)<small>₹3,000 + ₹1,000</small></span><span class="amt">₹4,000</span></div>
+    <div class="bar"><i style="width:20%"></i></div>
+  </li>
+  <li>
+    <div class="spendrow"><span class="who">Mr Kanah (manifabric)<small>4 June</small></span><span class="amt">₹3,860</span></div>
+    <div class="bar"><i style="width:19%"></i></div>
+  </li>
+  <li>
+    <div class="spendrow"><span class="who">Bajaj Finance EMI<small>2 June — cut every month</small></span><span class="amt">₹3,290</span></div>
+    <div class="bar"><i style="width:16%"></i></div>
+  </li>
+</ul>
+
+<h2>Small daily spends</h2>
+<p class="note">Recharges, petrol, food, small shops — many small payments together.</p>
+<ul class="spend smallspend">
+  <li>
+    <div class="spendrow"><span class="who">All small spends together<small>About 40 small payments over 12 days</small></span><span class="amt">≈ ₹15,000</span></div>
+    <div class="bar"><i style="width:75%"></i></div>
+  </li>
+</ul>
+
+<h2>How the balance fell, day by day</h2>
+<ul class="ladder">
+  <li class="up"><div class="ldate">29 May</div><div class="lmain"><span class="lwhat">Salary came</span><span class="lbal">₹1,03,073</span></div></li>
+  <li><div class="ldate">31 May</div><div class="lmain"><span class="lwhat">Mohamed ₹3,000 · Yogeshwa ₹3,500 · Netflix, recharge</span><span class="lbal">₹85,973</span></div></li>
+  <li><div class="ldate">2 June</div><div class="lmain"><span class="lwhat">Bajaj EMI · shop ₹5,000 · diesel ₹1,031</span><span class="lbal">₹71,097</span></div></li>
+  <li><div class="ldate">3 June</div><div class="lmain"><span class="lwhat">Auto-debit ₹13,837 cut</span><span class="lbal">₹57,260</span></div></li>
+  <li><div class="ldate">4 June</div><div class="lmain"><span class="lwhat">Prabhu ₹10,000 · cloth shop ₹3,860</span><span class="lbal">₹42,536</span></div></li>
+  <li class="up"><div class="ldate">5 June</div><div class="lmain"><span class="lwhat">₹10,000 came from Selvaraj</span><span class="lbal">₹52,536</span></div></li>
+  <li><div class="ldate">6 June</div><div class="lmain"><span class="lwhat">Yogeshwa ₹3,500 + small spends</span><span class="lbal">₹46,415</span></div></li>
+  <li><div class="ldate">7 June</div><div class="lmain"><span class="lwhat">Mrs Kott ₹20,000 — biggest single payment</span><span class="lbal">₹24,365</span></div></li>
+  <li><div class="ldate">8 June</div><div class="lmain"><span class="lwhat">Petrol ₹1,005 · recharges · Story TV</span><span class="lbal">₹21,708</span></div></li>
+  <li><div class="ldate">10 June</div><div class="lmain"><span class="lwhat">Yogeshwa ₹4,000 · Kokila ₹1,006</span><span class="lbal">₹16,483</span></div></li>
+</ul>
+
+<div class="takeaway">
+  <h2>In one line</h2>
+  <p>The salary did not vanish in small spends. <b>About ₹82,000 went out in 9 big transfers and EMIs.</b></p>
+  <p>Every month, two fixed cuttings (₹13,837 + ₹3,290 Bajaj) take <b>₹17,127</b> before anything else.</p>
+  <p class="good">Next salary comes around 29–30 June. Until then, ₹16,483 must last — best to avoid big transfers.</p>
+</div>
+
+</body>
+</html>
